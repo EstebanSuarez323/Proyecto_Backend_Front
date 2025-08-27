@@ -1,0 +1,44 @@
+Antes de iniciar un proyecto backend se debe revisar si esta instalado node.js y si están las restricciones de windows powershell están desactivadas para los paquetes npm. de lo contrario sale este error muy común:
+npm : No se puede cargar el 
+archivo C:\Program 
+Files\nodejs\npm.ps1 porque la 
+ejecución de scripts está 
+deshabilitada en este sistema. 
+Para obtener más información, 
+consulta el tema 
+about_Execution_Policies en https
+:/go.microsoft.com/fwlink/?LinkID
+=135170.
+En línea: 1 Carácter: 1
++ npm init
++ ~~~
+    + CategoryInfo          : Se
+   curityError: (:) [], PSSecur
+  ityException
+    + FullyQualifiedErrorId : Un
+   authorizedAccess
+
+si te sale este error debes emplear el siguiente comando en consola de powershell como administrador:
+PowerShell sin restricciones para paquetes npm:
+Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+
+Luego verificamos la versión de node.js con el comando: "node --version" en caso de que no este instalado hay que ir a instalar node desde la pagina web
+
+Para iniciar un proyecto backend con node.js y el framework express se necesita iniciar este comando: 
+"npm init" este comando inicia un proyecto backend y debes escribir los datos y configuración iniciales de proyecto.
+
+"npm init -y" este comando crea por default el proyecto backend.
+
+Ahora bien, para que un proyecto backend funcione adecuadamente se van a instalar las siguientes dependencias y librerías de desarrollo:
+
+"npm i express jsonwebtoken mysql2 bcrypt multer cors dotenv"
+"npm i nodemon --save-dev"
+
+Luego de instalar las dependencias en el package.json en la sección de scripts se debe adjuntar dentro del json los siguientes comando: 
+"start": "node server.js",
+"dev": "nodemon server.js"
+
+Y luego de esto finalmente hemos terminado de configurar el proyecto backend.
+
+Finalmente luego de codificar las carpetas y los archivos dentro de las carpetas vamos a ejecutar en consola el comando: 
+"npm run dev"

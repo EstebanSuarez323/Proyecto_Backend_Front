@@ -1,0 +1,17 @@
+git init
+(Este comando sirve para iniciar o crear una carpeta git_local)
+
+git branch -M main
+(Este comando sirve para renombrar la rama master por main)
+
+git add .
+(Este comando sirve para agregar todos los archivos y carpetas del proyecto locales)
+
+git commit -m "first commit"
+(Este comando es para realizar la descripción o comentario de la version que se esta subiendo al repositorio)
+
+git remote add origin URL:nombre_del_respositorio_que_hayas_creado
+(Este comando le pegas luego de origin la dirección o la URL a donde apunta tu repositorio)
+
+git push -u origin main
+(Este comando sube todo a la rama principal la cual va ha ser main)
