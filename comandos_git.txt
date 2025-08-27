@@ -15,3 +15,11 @@ git remote add origin URL:nombre_del_respositorio_que_hayas_creado
 
 git push -u origin main
 (Este comando sube todo a la rama principal la cual va ha ser main)
+
+Computador personal 
+git config --global user.email "you@example.com"
+ git config --global user.name "Your Name"
+
+Computador genérico
+git config user.email "estebanzuarezgiraldo@gmail.com"
+git config user.name "EstebanSuarez323"
